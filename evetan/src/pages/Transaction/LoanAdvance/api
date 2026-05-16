@@ -1,0 +1,371 @@
+
+http://192.168.6.45:1212/lam/api/loan-receive/get-loanType
+
+{
+    "status": "success",
+    "data": [
+        {
+            "name": "Receive Salary Advance",
+            "code": "39"
+        }
+    ],
+    "error": null,
+    "info": null
+}
+
+
+http://192.168.6.45:1212/lam/api/loan-advance/get-employee-details
+
+req:
+{
+    "filters": [
+        {
+            "field": "employeeCode",
+            "operator": "GTE",
+            "value": "1000100000000000340",
+            "dataType": "long"
+        },
+        {
+            "field": "employeeCode",
+            "operator": "LTE",
+            "value": "1000100000000000350",
+            "dataType": "long"
+        }
+    ],
+    "page": "0",
+    "size": "100"
+}
+
+response: 
+{
+    "status": null,
+    "data": [
+        {
+            "manualCode": "25104",
+            "employeeName": "Masnxssdsgid",
+            "deparmentCode": "1000100000000000039",
+            "departmentName": "Production",
+            "employeeCode": "1000100000000000345"
+        },
+        {
+            "manualCode": "",
+            "employeeName": "Manssdsgid",
+            "deparmentCode": "1000100000000000039",
+            "departmentName": "Production",
+            "employeeCode": "1000100000000000342"
+        },
+        {
+            "manualCode": "jsksr",
+            "employeeName": "Dhilgojar",
+            "deparmentCode": "1000100000000000039",
+            "departmentName": "Production",
+            "employeeCode": "1000100000000000346"
+        }
+    ],
+    "error": null,
+    "info": null,
+    "page": 0,
+    "size": 100,
+    "totalCount": 3,
+    "bop": true,
+    "eop": true
+}
+
+
+http://192.168.6.45:1212/lam/api/loan-advance/save-record
+
+req:
+
+{
+    "docId": null,
+    "vType": "37",
+    "vno": null,
+    "recIdPrefix": null,
+    "recId": null,
+    "vPrefix": null,
+    "vDate": "1768822069",
+    "employeeCode": "1000100000000000357",
+    "departmentCode": "1000100000000000280",
+    "remark": "KRSNA",
+    "totalInstallments": "3",
+    "dueDate": "1769002073",
+    "installmentAmt": "3000",
+    "isOpening": "1",
+    "uEntDt": null,
+    "uName": null,
+    "preparedBy": null,
+    "preparedDt": null,
+    "site_Code": null,
+    "approvedBy": null,
+    "approvalDateTime": null,
+    "wtaCode": null,
+    "transferDt": null,
+    "u_EntDt_LatestLine": "2026-01-22 17:19:54.546",
+    "preparedByIP": null,
+    "loanInstallmentDtoList": [
+        {
+            "docId": null,
+            "vsno": "1",
+            "installmentAmt": "5000.00",
+            "receiveAmt": "00.00",
+            "isStatus": "0",
+            "installmentDate": "1769061216"
+        },
+        {
+            "docId": null,
+            "vsno": "2",
+            "installmentAmt": "5000.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1771739616"
+        },
+        {
+            "docId": null,
+            "vsno": "3",
+            "installmentAmt": "5000.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1774158816"
+        },
+        {
+            "docId": null,
+            "vsno": "4",
+            "installmentAmt": "5000.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1776837216"
+        }
+    ],
+    "modifyReasonMdlDTO": {
+        "keyCode": "100010001",
+        "keyValue": "Correction",
+        "mode": "EDIT",
+        "remark": "aise Hi",
+        "lstCancelReason": null
+    }
+}
+
+
+
+
+http://192.168.6.45:1212/lam/api/loan-advance/get-moveRec?docId=100010362500000032
+
+response:
+{
+    "status": "success",
+    "data": {
+        "docId": "100010362500000032",
+        "loanType": "Loan",
+        "vno": "27",
+        "recIdPrefix": "/LOAN25HO",
+        "recId": "27/LOAN25HO",
+        "employeeCode": "1000100000000000032",
+        "employeeName": "Ashwani pandey jee",
+        "departmentCode": "1000100000000000280",
+        "departmentName": "Sales",
+        "remark": "KRSNA",
+        "totalInstallments": "3",
+        "dueDate": "21-Jan-2026",
+        "installmentAmt": "3000.0000000",
+        "isOpening": "1",
+        "preparedBy": "SA",
+        "preparedDt": "2026-01-22 17:17:47.138",
+        "site_Code": "1",
+        "approvedBy": "SA",
+        "approvalDateTime": "2026-01-27 13:38:00.721",
+        "wtaCode": null,
+        "transferDt": null,
+        "u_EntDt_LatestLine": "2026-01-27 13:38:00.721",
+        "preparedByIP": null,
+        "preparedInfo": "SA 22-Jan-2026 17:17:47",
+        "modifiedInfo": "SA 22-Jan-2026 17:22:43",
+        "approvedInfo": "SA 27-Jan-2026 13:38:00",
+        "loanInstallmentDtoList": [
+            {
+                "docId": "100010362500000032",
+                "vsno": "1",
+                "installmentAmt": "5000.0000000",
+                "receiveAmt": "2000.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010362500000032",
+                "vsno": "2",
+                "installmentAmt": "5000.0000000",
+                "receiveAmt": "5000.0000000",
+                "isStatus": "2",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010362500000032",
+                "vsno": "3",
+                "installmentAmt": "5000.0000000",
+                "receiveAmt": "5000.0000000",
+                "isStatus": "2",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010362500000032",
+                "vsno": "4",
+                "installmentAmt": "5000.0000000",
+                "receiveAmt": "5000.0000000",
+                "isStatus": "2",
+                "installmentDate": null
+            }
+        ],
+        "modifyReasonMdlDTO": null,
+        "uname": "SA",
+        "uentDt": "2026-01-22 17:22:43.77",
+        "vprefix": "25",
+        "vType": "36",
+        "vDate": null
+    },
+    "error": null,
+    "info": null
+}
+
+
+PUT : API
+==============
+http://192.168.6.45:1212/lam/api/loan-advance/approve-loanAdvance?docId=100010362500000032
+
+DELETE : API
+==============
+http://192.168.6.45:1212/lam/api/loan-advance/delete-record?docId=100010362500000029
+
+http://192.168.6.45:1212/lam/api/loan-advance/get-modify-reason
+
+response:
+{
+    "status": "success",
+    "data": [
+        {
+            "name": "System Activity",
+            "code": "100010001"
+        },
+        {
+            "name": "Correction",
+            "code": "100010002"
+        },
+        {
+            "name": "By Mistake",
+            "code": "100010003"
+        },
+        {
+            "name": "Aise Hi",
+            "code": "100010004"
+        },
+        {
+            "name": "Shree Raghunath Jee Jane!",
+            "code": "100010005"
+        }
+    ],
+    "error": null,
+    "info": null
+}
+
+
+http://192.168.6.45:1212/lam/api/loan-advance/get-modify-reason-details?code=100010362500000028
+
+response:
+{
+    "status": "success",
+    "data": [
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010362500000028",
+            "v_SNo": null,
+            "mode": "Delete",
+            "modifyReason": "Correction",
+            "remark": "aise hi mera dimaag kharab tha samjhe",
+            "dateTime": "21-Jan-2026/17:53:34",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010362500000028",
+            "v_SNo": null,
+            "mode": "Edit",
+            "modifyReason": "Correction",
+            "remark": "aise Hi",
+            "dateTime": "21-Jan-2026/16:10:17",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010362500000028",
+            "v_SNo": null,
+            "mode": "Edit",
+            "modifyReason": "Correction",
+            "remark": "aise Hi",
+            "dateTime": "21-Jan-2026/16:05:05",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010362500000028",
+            "v_SNo": null,
+            "mode": "New",
+            "modifyReason": "System Activity",
+            "remark": "",
+            "dateTime": "21-Jan-2026/15:48:21",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        }
+    ],
+    "error": null,
+    "info": null
+}
+
+
+http://192.168.6.45:4043/api/loan-advance/loan-detail/get-find
+ 
+ 
+req:
+ 
+{
+    "page": "0",
+    "size": "10",
+    "filters": [
+        {
+            "field": "docId",
+            "operator": "EQ",
+            "value": "100010362500000023",
+            "dataType": "long"
+        }
+    ]
+   
+}
+ 
+Response:
+{
+    "status": "success",
+    "data": [
+        {
+            "docId": "100010362500000023",
+            "recId": "18/LOAN25HO",
+            "departmentCode": "1000100000000000280",
+            "employeeCode": "1000100000000000031",
+            "departmentName": "Sales",
+            "preparedBy": "SA",
+            "employeeName": "Ashwani pandey",
+            "manualCode": "20109"
+ 
+        }
+    ],
+    "error": null,
+    "info": null,
+    "page": 0,
+    "size": 10,
+    "totalCount": 1,
+    "bop": true,
+    "eop": true
+}

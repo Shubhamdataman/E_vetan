@@ -1,0 +1,72 @@
+{
+    "docId": null,
+    "vType": null,
+    "vno": null,
+    "recIdPrefix": null,
+    "recId": null,
+    "vPrefix": null,
+    "vDate": "1769775248",
+    "employeeCode": "1000100000000000256",
+    "departmentCode": "1000100000000000039",
+    "departmentName": "Production",
+    "remark": "sachin",
+    "advanceAmt": "3500",
+    "totalInstallments": "5",
+    "dueDate": "1770402600",
+    "installmentAmt": "700",
+    "isOpening": "1",
+    "uEntDt": null,
+    "uName": null,
+    "preparedBy": null,
+    "preparedDt": null,
+    "site_Code": null,
+    "approvedBy": null,
+    "approvalDateTime": null,
+    "wtaCode": null,
+    "transferDt": null,
+    "u_EntDt_LatestLine": null,
+    "preparedByIP": null,
+    "loanInstallmentDtoList": [
+        {
+            "docId": null,
+            "vsno": "1",
+            "installmentAmt": "700.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1770402600"
+        },
+        {
+            "docId": null,
+            "vsno": "2",
+            "installmentAmt": "700.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1772821800"
+        },
+        {
+            "docId": null,
+            "vsno": "3",
+            "installmentAmt": "700.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1775500200"
+        },
+        {
+            "docId": null,
+            "vsno": "4",
+            "installmentAmt": "700.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1778092200"
+        },
+        {
+            "docId": null,
+            "vsno": "5",
+            "installmentAmt": "700.00",
+            "receiveAmt": "0.00",
+            "isStatus": "0",
+            "installmentDate": "1780770600"
+        }
+    ],
+    "modifyReasonMdlDTO": null
+}

@@ -1,0 +1,287 @@
+/* Card */
+.dmClassCardLight {
+  background-color: #f9f9f9 !important;
+  color: #0d0d0d !important;
+}
+
+.dmClassCardDark {
+  background-color: #171717 !important;
+  color: #ffffff !important;
+}
+
+/* Button */
+.dmClassButtonLight {
+  background-color: #334e58 !important;
+  color: #ffffff !important;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+}
+
+.dmClassButtonLight:hover {
+  background-color: #2b3f48 !important;
+  color: #ffffff !important;
+  transform: scale(1.02);
+}
+
+.dmClassButtonDark {
+  background-color: #444444 !important;
+  color: #ffffff !important;
+  font-size: 14px;
+  text-transform: uppercase !important;
+  font-weight: 700;
+}
+
+.dmClassButtonDark:hover {
+  background-color: #2b3f48 !important;
+  color: #ffffff !important;
+  transform: scale(1.02);
+}
+
+.dmClassButtonLightDisabled {
+  background-color: #334e58 !important;
+  color: #bdbdbd !important;
+  cursor: not-allowed !important;
+  text-transform: uppercase !important;
+}
+
+.dmClassButtonDarkDisabled {
+  background-color: #444444 !important;
+  color: #bdbdbd !important;
+  cursor: not-allowed !important;
+  text-transform: uppercase !important;
+}
+
+/* Textfield */
+.dmClassTextfieldLight {
+  color: #ffffff !important;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+}
+
+.dmClassTextfieldLight:hover {
+  color: #ffffff !important;
+}
+
+.dmClassTextfieldDark {
+  color: #ffffff !important;
+  font-size: 14px;
+  text-transform: uppercase !important;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+}
+
+.dmClassTextfieldDark:hover {
+  color: #ffffff !important;
+}
+
+.dmClassTextfieldLightDisabled {
+  color: #bdbdbd !important;
+  cursor: not-allowed !important;
+  text-transform: uppercase !important;
+}
+
+.dmClassTextfieldDarkDisabled {
+  color: #bdbdbd !important;
+  cursor: not-allowed !important;
+  text-transform: uppercase !important;
+}
+
+.dmClassTextfieldLight :global(.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #334e58 !important;
+}
+
+.dmClassTextfieldDark :global(.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #334e58 !important;
+}
+
+/* Autocomplete */
+.dmClassAutocompleteLight {
+  color: #ffffff !important;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+}
+
+.dmClassAutocompleteLight:hover {
+  color: #ffffff !important;
+}
+
+.dmClassAutocompleteDark {
+  color: #ffffff !important;
+  font-size: 14px;
+  text-transform: uppercase !important;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+}
+
+.dmClassAutocompleteDark:hover {
+  color: #ffffff !important;
+}
+
+.dmClassAutocompleteLightDisabled {
+  color: #bdbdbd !important;
+  cursor: not-allowed !important;
+  text-transform: uppercase !important;
+}
+
+.dmClassAutocompleteDarkDisabled {
+  color: #bdbdbd !important;
+  cursor: not-allowed !important;
+  text-transform: uppercase !important;
+}
+
+.dmClassAutocompleteLight
+  :global(.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #334e58 !important;
+}
+
+.dmClassAutocompleteDark
+  :global(.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #334e58 !important;
+}
+
+.dmDialogTitle {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.dmDivider {
+  height: 8px;
+  background-color: black;
+  margin-bottom: 8px;
+}
+
+.dmDialogActions {
+  justify-content: center;
+  padding-bottom: 16px;
+}
+
+.dmDialogActionsYessButton {
+  color: #fff;
+  background-color: #1976d2;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.dmDialogActionsYessButton:hover {
+  background-color: #1565c0 !important;
+}
+
+.dmDialogActionsNoButton {
+  color: #fff;
+  background-color: #d32f2f;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.dmDialogActionsNoButton:hover {
+  background-color: #b71c1c !important;
+}
+.dmDialogContainer {
+  border-radius: 24px;
+  padding: 8px;
+  min-width: 2000px;
+  background-color: #f9f9f9;
+  border: 2px solid black;
+}
+
+.dmDialogContainerBackdrop {
+  backdrop-filter: blur(5px);
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.dmDataGridContainer {
+  height: calc(100vh - 485px);
+  overflow-y: auto;
+}
+.dmMobileDataGridBox {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 8px;
+}
+
+.dmMobileDataGridCardContainer {
+  padding: 8px;
+}
+
+.dmTopControlAppBar {
+  background-color: transparent !important;
+  box-shadow: 0px;
+  background-image: none !important;
+}
+
+.dmTopControlFormTitle {
+  color: 'text.primary';
+  line-height: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  /* -webkit-line-clamp: 2px; */
+  -webkit-box-orient: vertical;
+  white-space: normal;
+  max-height: 2.4em;
+  font-weight: bold;
+}
+
+.dmTopControlContainer {
+  /* background-color: #F9F9F9 !important; */
+  display: flex !important;
+  align-items: center !important;
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+  border-radius: 24px !important;
+}
+
+@media screen and (max-width: 600px) {
+  .dmDataGridContainer {
+    height: calc(100vh - 250px);
+    overflow-y: auto;
+  }
+  .dmTopControlFormTitle {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .dmTopControlFormTitle {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .dmTopControlFormTitle {
+    font-size: 20px;
+  }
+}
+
+footer {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin-top: 0.5 !important;
+}
+
+.dmMobileDataGridCardContainer .dmMobileDataGridCardBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dmMultiHelpBox {
+  height: 300;
+  overflow-y: auto;
+  position: absolute;
+  z-index: 100;
+  width: 100%;
+}
+
+.dm-payment-tab-container .MuiTabs-indicator {
+  display: none !important;
+}

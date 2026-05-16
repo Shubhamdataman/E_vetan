@@ -1,0 +1,123 @@
+{
+    "status": "success",
+    "data": {
+        "docId": "100010372500000015",
+        "loanType": "Salary Advance",
+        "vno": "15",
+        "recIdPrefix": "/SADV25HO",
+        "recId": "15/SADV25HO",
+        "employeeCode": "1000100000000000361",
+        "manualCode": "26011",
+        "employeeName": "Test Employee",
+        "departmentCode": null,
+        "departmentName": null,
+        "advanceAmt": "50000.0000000",
+        "remark": "",
+        "totalInstallments": "10",
+        "dueDate": "07-Feb-2026",
+        "installmentAmt": "5200.0000000",
+        "isOpening": "1",
+        "preparedBy": "sa",
+        "preparedDt": "2026-01-30 15:36:32.373",
+        "site_Code": "1",
+        "approvedBy": null,
+        "approvalDateTime": null,
+        "wtaCode": null,
+        "transferDt": null,
+        "u_EntDt_LatestLine": null,
+        "preparedByIP": null,
+        "preparedInfo": "sa 30-Jan-2026 15:36:32",
+        "modifiedInfo": null,
+        "approvedInfo": null,
+        "loanInstallmentDtoList": [
+            {
+                "docId": "100010372500000015",
+                "vsno": "1",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "2",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "3",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "4",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "5",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "6",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "7",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "8",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "9",
+                "installmentAmt": "5200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            },
+            {
+                "docId": "100010372500000015",
+                "vsno": "10",
+                "installmentAmt": "3200.0000000",
+                "receiveAmt": "0.0000000",
+                "isStatus": "0",
+                "installmentDate": null
+            }
+        ],
+        "modifyReasonMdlDTO": null,
+        "uname": null,
+        "vprefix": "25",
+        "uentDt": null,
+        "vType": "37",
+        "vDate": null
+    },
+    "error": null,
+    "info": null
+}

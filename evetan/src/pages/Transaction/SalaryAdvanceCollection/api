@@ -1,0 +1,344 @@
+API- POST PAGGING
+http://192.168.6.45:1212/lam/api/loan-receive/get-employee-details
+ 
+Request:
+{
+    "filters": [
+        {
+            "field": "departmentCode",
+            "operator": "LTE",
+            "value": "1000100000000000039",
+            "dataType": "long"
+        }
+    ],
+    "page": "0",
+    "size": "10"
+}
+ 
+Response:
+{
+    "status": "success",
+    "data": [
+        {
+            "manualCode": "1000100000000000337",
+            "employeeName": "Samantha",
+            "departmentCode": "1000100000000000039",
+            "departmentName": "Production",
+            "employeeCode": "1000100000000000337"
+        }
+    ],
+    "error": null,
+    "info": null,
+    "page": 0,
+    "size": 10,
+    "totalCount": 1,
+    "bop": true,
+    "eop": true
+}
+ 
+API- POST 
+http://192.168.6.45:1212/lam/api/loan-receive/save-record
+ 
+Request:
+{
+    "docId": null,
+    "vType": null,
+    "vno": null,
+    "recIdPrefix": null,
+    "recId": null,
+    "vPrefix": null,
+    "vDate": "1768822069",
+    "employeeCode": "1000100000000000363",
+    "departmentCode": "1000100000000000280",
+    "remark": "Jai Shree Radha Krishna",
+    "amount": "100",
+    "paymentMode": "C",
+    "chqNo": "1223sfdsf22424",
+    "chqDate": "1768822069",
+    "clgDate": null,
+    "clgRemark": "jai shree krishna",
+    "uName": null,
+    "preparedBy": null,
+    "preparedDt": null,
+    "siteCode": null,
+    "approvedBy": null,
+    "approvalDateTime": null,
+    "wtaCode": null,
+    "transferDt": null,
+    "u_EntDt_LatestLine": null,
+    "preparedByIP": null,
+    "preparedInfo": null,
+    "modifiedInfo": null,
+    "modifyReasonMdlDTO": {
+        "keyCode": "100010001",
+        "keyValue": "Correction",
+        "mode": "EDIT",
+        "remark": "aise Hi",
+        "lstCancelReason": null
+    }
+}
+ 
+Response:
+{
+    "status": "success",
+    "data": "Data Saved successfully...!!!",
+    "error": null,
+    "info": null
+}
+ 
+API- POST PAGGING
+http://192.168.6.45:1212/lam/api/loan-receive/get-find
+Request:
+{
+    "filters": [
+        {
+            "field": "recId",
+            "operator": "EQ",
+            "value": "106/RSADV25HO",
+            "dataType": "String"
+        }
+    ],
+    "page": "0",
+    "size": "10"
+}
+ 
+Response:
+{
+    "status": "success",
+    "data": [
+        {
+            "docId": "100010392500000111",
+            "recId": "106/RSADV25HO",
+            "departmentCode": "1000100000000000280",
+            "employeeCode": "1000100000000000363",
+            "departmentName": "Sales",
+            "preparedBy": "SA",
+            "employeeName": "Narendra Modi2",
+            "manualCode": "201014"
+        }
+    ],
+    "error": null,
+    "info": null,
+    "page": 0,
+    "size": 10,
+    "totalCount": 1,
+    "bop": true,
+    "eop": true
+}
+ 
+API- GET
+http://192.168.6.45:1212/lam/api/loan-receive/get-moveRec?docId=100010392500000087
+ 
+Response:
+{
+    "status": "success",
+    "data": {
+        "docId": "100010392500000111",
+        "vno": "39",
+        "recIdPrefix": "/RSADV25HO",
+        "manualCode": "201014",
+        "recId": "106/RSADV25HO",
+        "employeeCode": "1000100000000000363",
+        "employeeName": "Narendra Modi2",
+        "departmentCode": "1000100000000000280",
+        "departmentName": "Sales",
+        "remark": "Jai Shree Radha Krishna",
+        "amount": "10000.0000000",
+        "paymentMode": "CASH",
+        "chqNo": "1223sfdsf22424",
+        "chqDate": "19-Jan-2026",
+        "clgDate": null,
+        "clgRemark": null,
+        "preparedBy": "SA",
+        "preparedDt": "2026-01-31 15:08:03.353",
+        "siteCode": "1",
+        "approvedBy": null,
+        "approvalDateTime": null,
+        "wtaCode": null,
+        "transferDt": null,
+        "u_EntDt_LatestLine": null,
+        "preparedByIP": "",
+        "preparedInfo": "SA 31-Jan-2026 15:08:03",
+        "modifiedInfo": null,
+        "modifyReasonMdlDTO": null,
+        "vprefix": "25",
+        "uentDt": null,
+        "uname": null,
+        "vType": "39",
+        "vDate": null
+    },
+    "error": null,
+    "info": null
+}
+ 
+API- DELETE
+http://192.168.6.45:1212/lam/api/loan-receive/delete-record?docId=100010392500000092
+ 
+Request:
+{
+    "keyCode": "100010001",
+    "keyValue": "Correction",
+    "mode": "DELETE",
+    "remark": "aise hi mera dimaag kharab tha samjhe",
+    "lstCancelReason": null
+}
+ 
+Response:
+{
+    "status": "success",
+    "data": "salary advance collection deleted successfully",
+    "error": null,
+    "info": null
+}
+ 
+API- GET
+http://192.168.6.45:1212/lam/api/loan-receive/get-modify-reason
+ 
+Response:
+{
+    "status": "success",
+    "data": [
+        {
+            "name": "System Activity",
+            "code": "100010001"
+        },
+        {
+            "name": "Correction",
+            "code": "100010002"
+        },
+        {
+            "name": "By Mistake",
+            "code": "100010003"
+        },
+        {
+            "name": "Aise Hi",
+            "code": "100010004"
+        },
+        {
+            "name": "Shree Raghunath Jee Jane!",
+            "code": "100010005"
+        }
+    ],
+    "error": null,
+    "info": null
+}
+ 
+API- GET
+http://192.168.6.45:1212/lam/api/loan-receive/get-modify-reason-details?code=100010392500000092
+Response:
+{
+    "status": "success",
+    "data": [
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Delete",
+            "modifyReason": "Correction",
+            "remark": "aise hi mera dimaag kharab tha samjhe",
+            "dateTime": "31-Jan-2026/15:15:02",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Delete",
+            "modifyReason": "Correction",
+            "remark": "aise hi mera dimaag kharab tha samjhe",
+            "dateTime": "31-Jan-2026/15:13:53",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Delete",
+            "modifyReason": "Correction",
+            "remark": "aise hi mera dimaag kharab tha samjhe",
+            "dateTime": "30-Jan-2026/17:49:26",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Edit",
+            "modifyReason": "Correction",
+            "remark": "aise Hi",
+            "dateTime": "30-Jan-2026/17:48:39",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Edit",
+            "modifyReason": "Correction",
+            "remark": "aise Hi",
+            "dateTime": "30-Jan-2026/17:48:38",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Edit",
+            "modifyReason": "Correction",
+            "remark": "aise Hi",
+            "dateTime": "30-Jan-2026/17:48:36",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Edit",
+            "modifyReason": "Correction",
+            "remark": "aise Hi",
+            "dateTime": "30-Jan-2026/17:48:35",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "Edit",
+            "modifyReason": "Correction",
+            "remark": "aise Hi",
+            "dateTime": "30-Jan-2026/17:48:34",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        },
+        {
+            "keyCode": null,
+            "keyValue": null,
+            "docId": "100010392500000092",
+            "v_SNo": null,
+            "mode": "New",
+            "modifyReason": "System Activity",
+            "remark": "",
+            "dateTime": "30-Jan-2026/17:48:21",
+            "userName": "SA",
+            "siteSName": "Head office [DDP]"
+        }
+    ],
+    "error": null,
+    "info": null
+}
+ 

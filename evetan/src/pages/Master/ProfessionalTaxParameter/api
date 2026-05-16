@@ -1,0 +1,617 @@
+Professional Tax Parameter API Details 
+
+Please Change localhost by your hosted URL or IP; 
+
+ 
+
+GetGender 
+
+      http://localhost:1212/umm/api/professionalTax/getgender 
+
+Response: 
+{ 
+
+    "status": "success", 
+
+    "data": [ 
+
+        { 
+
+            "code": "100010188", 
+
+            "name": "Male", 
+
+            "shortName": "M" 
+
+        }, 
+
+        { 
+
+            "code": "100010187", 
+
+            "name": "Female", 
+
+            "shortName": "F" 
+
+        }, 
+
+        { 
+
+            "code": "100010190", 
+
+            "name": "Other", 
+
+            "shortName": "O" 
+
+        }, 
+
+        { 
+
+            "code": "100010191", 
+
+            "name": "Unknown", 
+
+            "shortName": "U" 
+
+        }, 
+
+        { 
+
+            "code": "100010186", 
+
+            "name": "Ambiguous", 
+
+            "shortName": "A" 
+
+        }, 
+
+        { 
+
+            "code": "100010189", 
+
+            "name": "Not applicable", 
+
+            "shortName": "N" 
+
+        } 
+
+    ], 
+
+    "error": null, 
+
+    "info": null 
+
+} 
+
+ 
+
+ 
+
+GetState 
+
+http://localhost:1212/umm/api/professionalTax/getstate 
+
+http://192.168.6.45:1212/umm/api/professionalTax/getstate
+
+Response: 
+
+ 
+
+{ 
+
+    "status": "success", 
+
+    "data": [ 
+
+        { 
+
+            "code": "100010001", 
+
+            "name": "jangid", 
+
+            "numericcode": "77", 
+
+            "textcode": "MJ" 
+
+        }, 
+
+        { 
+
+            "code": "100010002", 
+
+            "name": "GUJARAT", 
+
+            "numericcode": "24", 
+
+            "textcode": "GJ" 
+
+        }, 
+
+        { 
+
+            "code": "100010003", 
+
+            "name": "HARYANA", 
+
+            "numericcode": "6", 
+
+            "textcode": "HR" 
+
+        }, 
+
+        { 
+
+            "code": "100010004", 
+
+            "name": "HIMACHAL PRADESH", 
+
+            "numericcode": "2", 
+
+            "textcode": "HP" 
+
+        }, 
+
+        { 
+
+            "code": "100010006", 
+
+            "name": "KARNATAKA", 
+
+            "numericcode": "29", 
+
+            "textcode": "KA" 
+
+        }, 
+
+        { 
+
+            "code": "100010008", 
+
+            "name": "PUNJAB", 
+
+            "numericcode": "3", 
+
+            "textcode": "PB" 
+
+        }, 
+
+        { 
+
+            "code": "100010009", 
+
+            "name": "RAJASTHAN", 
+
+            "numericcode": "8", 
+
+            "textcode": "RJ" 
+
+        }, 
+
+        { 
+
+            "code": "100010010", 
+
+            "name": "TAMIL NADU", 
+
+            "numericcode": "33", 
+
+            "textcode": "TN" 
+
+        }, 
+
+        { 
+
+            "code": "100010011", 
+
+            "name": "TELANGANA", 
+
+            "numericcode": "36", 
+
+            "textcode": "TG" 
+
+        }, 
+
+        { 
+
+            "code": "100010012", 
+
+            "name": "TRIPURA", 
+
+            "numericcode": "16", 
+
+            "textcode": "TR" 
+
+        }, 
+
+        { 
+
+            "code": "100010013", 
+
+            "name": "UTTAR PRADESH", 
+
+            "numericcode": "9", 
+
+            "textcode": "UP" 
+
+        }, 
+
+        { 
+
+            "code": "100010005", 
+
+            "name": "JHARKHAND", 
+
+            "numericcode": "20", 
+
+            "textcode": "JH" 
+
+        }, 
+
+        { 
+
+            "code": "100010014", 
+
+            "name": "DELHI NCR", 
+
+            "numericcode": "8", 
+
+            "textcode": "DL" 
+
+        }, 
+
+        { 
+
+            "code": "100010018", 
+
+            "name": "VISHNUPURI", 
+
+            "numericcode": "45", 
+
+            "textcode": "VP" 
+
+        }, 
+
+        { 
+
+            "code": "100010019", 
+
+            "name": "VISHNUPURI", 
+
+            "numericcode": "45", 
+
+            "textcode": "VP" 
+
+        }, 
+
+        { 
+
+            "code": "100010020", 
+
+            "name": "HARINAGAR", 
+
+            "numericcode": "45", 
+
+            "textcode": "HN" 
+
+        }, 
+
+        { 
+
+            "code": "100010021", 
+
+            "name": "HARINAGAR", 
+
+            "numericcode": "45", 
+
+            "textcode": "HN" 
+
+        } 
+
+    ], 
+
+    "error": null, 
+
+    "info": null 
+
+} 
+
+ 
+
+ 
+
+SaveRecord 
+
+ 
+
+http://localhost:1212/umm/api/professionalTax/saveRecord 
+
+ 
+
+Request: 
+
+{ 
+
+  "stateCode": "", 
+
+  "stateName": "HARYANA", 
+
+  "v_Sno": "", 
+
+  "genderCode": "", 
+
+  "genderName": "Male", 
+
+  "preparedBy": "admin", 
+
+  "preparedDt": "2026-02-11T10:30:00", 
+
+  "u_Name": "admin", 
+
+  "u_Entdt": "2026-02-11T10:30:00", 
+
+  "preparedInfo": "Prepared by admin on 11-Feb-2026", 
+
+  "modifiedInfo": "Modified by admin on 11-Feb-2026", 
+
+  "modifyReasonMdlDTO": { 
+
+    "reasonCode": "01", 
+
+    "reasonDescription": "Initial Entry" 
+
+  }, 
+
+  "grdProfessionalTax_MdlList": [ 
+
+    { 
+
+      "fromSalary": "0", 
+
+      "toSalary": "7500", 
+
+      "tax": "0" 
+
+    }, 
+
+    { 
+
+      "fromSalary": "7501", 
+
+      "toSalary": "10000", 
+
+      "tax": "175" 
+
+    }, 
+
+    { 
+
+      "fromSalary": "10001", 
+
+      "toSalary": "20000", 
+
+      "tax": "200" 
+
+    } 
+
+  ] 
+
+} 
+
+ 
+
+ 
+
+Response: 
+
+{ 
+
+    "status": "success", 
+
+    "data": null, 
+
+    "error": null, 
+
+    "info": null 
+
+} 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Find 
+
+
+# http://192.168.6.45:1212/umm/api/professionalTax/find
+
+http://localhost:1212/umm/api/professionalTax/find 
+
+Request : 
+
+{ 
+
+} 
+
+Response: 
+
+ 
+
+{ 
+
+    "status": "success", 
+
+    "data": [ 
+
+        { 
+
+            "statecode": 100010003, 
+
+            "statename": "HARYANA", 
+
+            "gendercode": 100010188, 
+
+            "gendername": "Male", 
+
+            "uniquekey": "s100010003zg100010188" 
+
+        }, 
+
+        { 
+
+            "statecode": 100010013, 
+
+            "statename": "UTTAR PRADESH", 
+
+            "gendercode": 100010188, 
+
+            "gendername": "Male", 
+
+            "uniquekey": "s100010013zg100010188" 
+
+        } 
+
+    ], 
+
+    "error": null, 
+
+    "info": null, 
+
+    "page": null, 
+
+    "size": null, 
+
+    "totalCount": null, 
+
+    "bop": null, 
+
+    "eop": null 
+
+} 
+
+ 
+
+ 
+
+Moverec 
+
+ 
+
+http://localhost:1212/umm/api/professionalTax/moveRec?uniquekey=s100010003zg100010188 
+
+ 
+
+Response: 
+
+{ 
+
+    "status": "success", 
+
+    "data": { 
+
+        "stateCode": "100010003", 
+
+        "stateName": "HARYANA", 
+
+        "genderCode": "100010188", 
+
+        "genderName": "Male", 
+
+        "preparedBy": "SA", 
+
+        "preparedDt": "2026-02-12 16:47:34.652", 
+
+        "u_Name": null, 
+
+        "u_Entdt": null, 
+
+        "modifyReasonMdlDTO": null, 
+
+        "preparedInfo": null, 
+
+        "modifiedInfo": null, 
+
+        "grdProfessionalTax_MdlList": [ 
+
+            { 
+
+                "v_Sno": "4", 
+
+                "fromSalary": "0.0000000", 
+
+                "toSalary": "7500.0000000", 
+
+                "tax": "0.0000000" 
+
+            }, 
+
+            { 
+
+                "v_Sno": "5", 
+
+                "fromSalary": "7501.0000000", 
+
+                "toSalary": "10000.0000000", 
+
+                "tax": "175.0000000" 
+
+            }, 
+
+            { 
+
+                "v_Sno": "6", 
+
+                "fromSalary": "10001.0000000", 
+
+                "toSalary": "20000.0000000", 
+
+                "tax": "200.0000000" 
+
+            } 
+
+        ] 
+
+    }, 
+
+    "error": null, 
+
+    "info": null 
+
+} 
+
+ 
+
+ 
+
+Delete Record: 
+
+ 
+
+http://localhost:1212/umm/api/professionalTax/deleteRecord?uniquekey=s100010003zg100010188 
+
+ 
+
+Response: 
+
+{ 
+
+    "status": "success", 
+
+    "data": "s100010003zg100010188", 
+
+    "error": null, 
+
+    "info": null 
+
+} 
+
+ 
+
+ 
+
+ 
+
+ 

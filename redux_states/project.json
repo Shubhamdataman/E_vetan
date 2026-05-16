@@ -1,0 +1,9 @@
+{
+  "name": "redux_states",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "redux_states/src",
+  "projectType": "library",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project redux_states --web",
+  "targets": {}
+}

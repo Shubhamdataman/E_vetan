@@ -1,0 +1,49 @@
+/* ================= TEXTFIELD ================= */
+
+.dmTextfieldLight {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.dmTextfieldDark {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.dmTextfieldDisabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* ================= AUTOCOMPLETE ================= */
+
+.dmAutocomplete {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ================= BUTTON ================= */
+
+.dmButton {
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: transform 0.2s ease-in-out;
+}
+
+.dmButton:hover {
+  transform: scale(1.02);
+}
+
+/* ================= CARD ================= */
+
+.dmCard {
+  border-radius: 16px;
+}
+
+/* ================= LAYOUT ================= */
+
+.dmFlexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

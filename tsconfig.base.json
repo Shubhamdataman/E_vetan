@@ -1,0 +1,27 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@dataman-erp/contexts": ["contexts/src/index.js"],
+      "@dataman-erp/redux_states": ["redux_states/src/index.js"],
+      "@dataman-erp/redux_states_ts": ["redux_states_ts/src/index.ts"],
+      "@dataman-erp/shared": ["shared/src/index.js"],
+      "@dataman-erp/shared-ts": ["shared-ts/src/index.ts"],
+      "evetan/Module": ["evetan/src/remote-entry.js"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

@@ -1,0 +1,116 @@
+// export const Self = () => {
+//   const createEmptyArray = () => { return []}
+//   const userMenu = createEmptyArray();
+//   function addMenuItem(
+//     moduleName,
+//     refModuleName,
+//     menuText,
+//     mnuName,
+//     toolTip,
+//     permission,
+//     saveDate,
+//     viewDate,
+//     deleteDate,
+//     allowValueUpto,
+//     controlPermission,
+//     userMenuList  //added
+//   ) {
+//     userMenu.push({
+//       moduleName,
+//       refModuleName,
+//       menuText,
+//       mnuName,
+//       toolTip,
+//       permission,
+//       saveDate,
+//       viewDate,
+//       deleteDate,
+//       allowValueUpto,
+//       controlPermission,
+//       userMenuList
+//     });
+//   }
+
+//   addMenuItem(
+//     'Utility',
+//     '',
+//     '',
+//     'manageUser',
+//     '',
+//     '',
+//     '',
+//     '',
+//     '',
+//     '',
+//     []
+//   );
+
+//   // const menuData = [
+//   //   {
+//   //     name: "Masters",
+//   //     icon: <BusinessIcon />,
+//   //     submenu: [
+//   //       { name: "Currency Master", icon: <AccountBalanceIcon />, permision: "AEDP" },
+//   //       { name: "Country Master", icon: <PublicIcon />, permision: "AEDP" },
+//   //       { name: "State Master", icon: <LanguageIcon />, permision: "AEDP" },
+//   //       { name: "City Master", icon: <LocationCityIcon />, permision: "AEDP" },
+//   //       { name: "Zone Master", icon: <CorporateFareIcon />, permision: "AEDP" },
+//   //       { name: "Nationality Master", icon: <FlagIcon />, permision: "AEDP"},
+//   //     ],
+//   //   },
+//   //   {
+//   //     name: "Manage Company",
+//   //     icon: <CorporateFareIcon />,
+//   //     submenu: [
+//   //       { name: "Product Licensed To", icon: <BusinessIcon />, permision: "AEDP"},
+//   //       { name: "Company Master", icon: <CorporateFareIcon />, permision: "AEDP"},
+//   //       { name: "Branch Master", icon: <AccountTreeIcon />, permision: "AEDP"},
+//   //       { name: "Site Master", icon: <LocationCityIcon />, permision: "AEDP"},
+//   //     ],
+//   //   },
+//   //   {
+//   //     name: "Manage User",
+//   //     icon: <PersonIcon />,
+//   //     submenu: [
+//   //       { name: "User Master", icon: <PersonIcon />, route: '/utilities/user-master', permision: "AEDP"},
+//   //       { name: "User Permission", icon: <VpnKeyIcon />, route: '/utilities/user-permission', permision: "AEDP"},
+//   //       { name: "Copy User Permission", icon: <VpnKeyIcon />, permision: "AEDP"},
+//   //       { name: "Change Password", icon: <VpnKeyIcon />, permision: "AEDP"},
+//   //     ],
+//   //   },
+//   //   {
+//   //     name: "General Reports",
+//   //     icon: <AssignmentIcon />,
+//   //     submenu: [{ name: "User Permission Register", icon: <AssignmentIcon />, permision: "AEDP" }],
+//   //   },
+//   //   {
+//   //     name: "Configurations",
+//   //     icon: <SettingsIcon />,
+//   //     submenu: [
+//   //       { name: "Overhead Master", icon: <SettingsIcon />, permision: "AEDP"},
+//   //       { name: "Overhead Configuration", icon: <SettingsIcon />, permision: "AEDP"},
+//   //       { name: "Overhead Line Configuration", icon: <SettingsIcon />, permision: "AEDP"},
+//   //       { name: "GST Structure", icon: <GavelIcon />, permision: "AEDP"},
+//   //       { name: "GUI Template Master", icon: <MenuBookIcon />, permision: "AEDP"},
+//   //       { name: "GUI Configuration", icon: <CodeIcon />, permision: "AEDP"},
+//   //       { name: "Walk Through Master", icon: <NoteAddIcon />, permision: "AEDP"},
+//   //     ],
+//   //   },
+//   //   {
+//   //     name: "Tools",
+//   //     icon: <StorageIcon />,
+//   //     submenu: [
+//   //       { name: "Manage Voucher Type", icon: <ReceiptIcon />, permision: "AEDP"},
+//   //       { name: "DocId Master", icon: <StorageIcon />, permision: "AEDP"},
+//   //       { name: "Number System", icon: <CodeIcon />, permision: "AEDP"},
+//   //       { name: "File Type Master", icon: <CodeIcon />, permision: "AEDP"},
+//   //       { name: "Modify Reason Master", icon: <SettingsIcon />, permision: "AEDP"},
+//   //       { name: "Menu Codification Master", icon: <MenuBookIcon />, permision: "AEDP"},
+//   //       { name: "OSR Export", icon: <BackupIcon />, permision: "AEDP"},
+//   //       { name: "OSR Import", icon: <BackupIcon />, permision: "AEDP"},
+//   //       { name: "Data Backup", icon: <BackupIcon />, permision: "AEDP"},
+//   //     ],
+//   //   },
+//   // ];
+
+// };
